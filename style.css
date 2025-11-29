@@ -1,0 +1,137 @@
+/* Selector de clase y personalización de imagenes  */
+.imagen-de-gatos {
+    width: 300px;
+    border-width: 10px;
+    border-color: blue;
+    border-style: solid;
+}
+
+/* .bordes-redondeados {
+    border-radius: 50%;
+} */
+
+/* Uso de contenedores (div) */
+.contenedor-listas {
+    background-color: silver;
+}
+
+/* Uso de id */
+/* #titulo-app-gatos {
+    font-size: 30px;
+    color: green;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+/* Padding y Margin */
+/* div {
+    background-color: crimson;
+} */
+
+/* img {
+    padding: 20px 15px 10px 5px;
+    margin: 20px 15px;
+    background-color: yellow;
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+} */
+
+/* Diferencia entre Padding y Margin */
+/* div {
+    border-width: 4px;
+    border-color: black;
+    border-style: solid;
+}
+
+img {
+    padding: 25px;
+    margin: 25px;
+    border-width: 4px;
+    border-color: black;
+    border-style: solid;
+} */
+
+/* Selectores de atributo  */
+img[alt] {
+    border-radius: 50%;
+}
+
+input[type="radio"] {
+    margin: 5px;
+}
+
+input[type="checkbox"] {
+    margin: 8px;
+}
+
+a[href="https://www.freecodecamp.org/espanol"] {
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Estilo aplicados al body */
+/* body {
+    background-color: black;
+    color: chocolate
+} */
+
+/* Códigos Hexadecimales para los colores */
+/* div {
+    background-color: #000000;
+} */
+
+h2 {
+    color: #eba234;
+}
+
+img {
+    border-radius: 50%;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #000000;
+}
+
+a {
+    color: #a730e3;
+}
+
+/* Códigos Hexadecimales abreviados */
+/* div {
+    background-color: #0ff;
+}
+
+h2 {
+    color: #f00;
+}
+
+img {
+    border-radius: 50%;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #0f0;
+}
+
+a {
+    color: #f0f;
+} */
+
+/* Valores RGB */
+div {
+    background-color: rgb(0, 255, 255);
+}
+
+h2 {
+    color: rgb(255, 0, 0);
+}
+
+img {
+    border-radius: 50%;
+    border-width: 3px;
+    border-style: solid;
+    border-color: rgb(0, 255, 0);
+}
+
+a {
+    color: rgb(255, 0, 255);
+}
